@@ -1,0 +1,16 @@
+# Everything is blocked unless it is listed here. The game is copyrighted by
+# Hasbro: its files, anything decoded from them, and pictures of it must never be
+# uploaded. Only add source code and documentation written for this project.
+*
+
+!/.gitignore
+!/LICENSE
+!/README.md
+!/play.py
+!/docs/
+!/docs/*.md
+!/engine/
+!/engine/*.html
+!/engine/*.js
+!/tools/
+!/tools/*.py
