@@ -6,11 +6,11 @@
 !/.gitignore
 !/LICENSE
 !/README.md
-!/play.py
+!/CMakeLists.txt
+!/cmake/
+!/cmake/*.cmake
 !/docs/
 !/docs/*.md
-!/engine/
-!/engine/*.html
-!/engine/*.js
-!/tools/
-!/tools/*.py
+!/src/
+!/src/*.cpp
+!/src/*.h

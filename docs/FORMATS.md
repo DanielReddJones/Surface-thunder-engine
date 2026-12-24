@@ -199,7 +199,7 @@ EXE's font loader rejects these, so an engine does not need them.
 {u32 tag, u32 length, data}. Tag 0x81 is the officer name; the rest unknown.
 
 ## How a mission looks: TDmsnNN-00.ini and the drawing rules
-Colours are 0-255. Fallbacks for missing values are in `look()` in `engine/main.js`.
+Colours are 0-255. Fallbacks for missing values are in `makeLook()` in `src/game.cpp`.
 - Order: sky, terrain, caustics, objects, water sheet, wake, effects, chart, instruments.
   (The original draws objects after the water; the engine draws them before it so hulls
   show through.)
